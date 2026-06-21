@@ -1,0 +1,8 @@
+.error {
+  padding: 0.875rem 1rem;
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+  border: 1px solid #fecaca;
+  border-radius: var(--radius-sm);
+  font-size: 0.9375rem;
+}
